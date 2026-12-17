@@ -1,0 +1,8 @@
+[project]
+name = "telegram-tasks-bot"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiogram>=3.13,<4",
+    "pydantic-settings>=2.7,<3",
+]
